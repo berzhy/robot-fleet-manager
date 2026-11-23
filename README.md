@@ -1,6 +1,12 @@
 # Fleet Orchestrator
 
-A frontend proof of concept for monitoring and controlling a mixed robot fleet, built for the Olivaw engineering challenge. The UI is the product here. The simulator and server exist to give it live data, failures and delayed commands to handle.
+An experiment in building a UI for monitoring and controlling a mixed robot fleet. It is a proof of concept: the simulator and server exist to give the interface live data, failures and delayed commands to handle.
+
+![Fleet view with live status counts, filters and the robot table](docs/fleet-view.png)
+
+![Robot view with live state, a reported problem, actions and the site map](docs/robot-view.png)
+
+![Filtering to robots that need attention, retrying one and finding it on the site map](docs/fleet-workflow.gif)
 
 ## Quick start
 
@@ -83,7 +89,7 @@ The UI does not re-implement fleet rules. Each robot arrives with its connection
 
 The browser's work stays bounded as the fleet grows. Search, filters, counts and pagination run on the server, and the table renders at most 50 rows, so it does not need virtualization. Polling fetches only the page on screen.
 
-## What I faked or left out
+## Scope and limitations
 
 - **Backend:** a small Next.js and SQLite server, sized for this demo. It is not a production ingestion design.
 - **Robots:** simulated by a Node process posting telemetry over HTTP.

@@ -23,7 +23,7 @@
 
 ## Code quality bar
 
-Readability is the top priority: the author walks reviewers through this code line by line, so it must read clearly on the first pass.
+Readability is the top priority: code must read clearly on the first pass.
 
 - Use what TanStack Query, Next.js, React and MUI already provide before writing custom machinery; custom code needs a one-sentence reason.
 - Full-word names; booleans read as questions (`isPending`, `hasFilters`); `onX` props and `handleX` handlers; one concept keeps one name across the codebase.
